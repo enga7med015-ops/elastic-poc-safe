@@ -1,2 +1,2 @@
-# asana-poc-safe
+# elastic-poc-safe
 Security research proof-of-concept
